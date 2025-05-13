@@ -21,6 +21,10 @@ const AddTrip = () => {
     const [destinationOptions, setDestinationOptions] = useState([]);
 
     useEffect(() => {
+        console.log("Destination Details:", destinationDetails);
+    }, [destinationDetails]);
+
+    useEffect(() => {
         const fetchDestinations = async () => {
             try {
                 const destinations = await DestinationService.getAllDestinations();
